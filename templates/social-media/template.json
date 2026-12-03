@@ -1,0 +1,147 @@
+{
+  "id": "social-media",
+  "family": "graphic",
+  "page_rhythm": [
+    "dark",
+    "base",
+    "alt",
+    "base"
+  ],
+  "sections": [
+    {
+      "id": "cover",
+      "layout": "cover",
+      "min_depth": "short"
+    },
+    {
+      "id": "overview",
+      "layout": "text_meta",
+      "min_depth": "short",
+      "requires": [
+        "brief:description"
+      ],
+      "params": {
+        "field": "description"
+      }
+    },
+    {
+      "id": "objectives",
+      "layout": "text",
+      "min_depth": "standard",
+      "requires": [
+        "brief:objectives"
+      ],
+      "params": {
+        "field": "objectives"
+      }
+    },
+    {
+      "id": "audience",
+      "layout": "text",
+      "min_depth": "standard",
+      "requires": [
+        "brief:audience"
+      ],
+      "params": {
+        "field": "audience"
+      }
+    },
+    {
+      "id": "creative_direction",
+      "layout": "text",
+      "min_depth": "standard",
+      "requires": [
+        "brief:creative_direction"
+      ],
+      "params": {
+        "field": "creative_direction"
+      }
+    },
+    {
+      "id": "concept",
+      "layout": "statement",
+      "min_depth": "standard",
+      "requires": [
+        "brief:concept"
+      ],
+      "params": {
+        "field": "concept"
+      }
+    },
+    {
+      "id": "campaign",
+      "layout": "feed_strip",
+      "min_depth": "short",
+      "requires": [
+        "images:any"
+      ]
+    },
+    {
+      "id": "posts",
+      "layout": "gallery",
+      "min_depth": "detailed",
+      "requires": [
+        "images:count>=4"
+      ],
+      "params": {
+        "variant": "mosaic"
+      }
+    },
+    {
+      "id": "typography",
+      "layout": "text",
+      "min_depth": "standard",
+      "requires": [
+        "brief:typography"
+      ],
+      "params": {
+        "field": "typography"
+      }
+    },
+    {
+      "id": "color_palette",
+      "layout": "palette",
+      "min_depth": "short",
+      "requires": [
+        "palette"
+      ]
+    },
+    {
+      "id": "mockups",
+      "layout": "mockups",
+      "min_depth": "standard",
+      "requires": [
+        "mockups"
+      ]
+    },
+    {
+      "id": "detail_pages",
+      "layout": "image_only",
+      "min_depth": "premium",
+      "requires": [
+        "images:any"
+      ]
+    },
+    {
+      "id": "deliverables",
+      "layout": "deliverables",
+      "min_depth": "detailed",
+      "requires": [
+        "images:any"
+      ]
+    },
+    {
+      "id": "recommendations",
+      "layout": "recommendations",
+      "min_depth": "standard",
+      "requires": [
+        "flag:include_recommendations"
+      ]
+    },
+    {
+      "id": "closing",
+      "layout": "closing",
+      "min_depth": "short"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "print",
+  "family": "graphic",
+  "page_rhythm": [
+    "base",
+    "alt",
+    "base",
+    "dark",
+    "alt"
+  ],
+  "sections": [
+    {
+      "id": "cover",
+      "layout": "cover",
+      "min_depth": "short"
+    },
+    {
+      "id": "overview",
+      "layout": "text_meta",
+      "min_depth": "short",
+      "requires": [
+        "brief:description"
+      ],
+      "params": {
+        "field": "description"
+      }
+    },
+    {
+      "id": "concept",
+      "layout": "statement",
+      "min_depth": "standard",
+      "requires": [
+        "brief:concept"
+      ],
+      "params": {
+        "field": "concept"
+      }
+    },
+    {
+      "id": "creative_direction",
+      "layout": "text",
+      "min_depth": "standard",
+      "requires": [
+        "brief:creative_direction"
+      ],
+      "params": {
+        "field": "creative_direction"
+      }
+    },
+    {
+      "id": "objectives",
+      "layout": "text",
+      "min_depth": "standard",
+      "requires": [
+        "brief:objectives"
+      ],
+      "params": {
+        "field": "objectives"
+      }
+    },
+    {
+      "id": "audience",
+      "layout": "text",
+      "min_depth": "standard",
+      "requires": [
+        "brief:audience"
+      ],
+      "params": {
+        "field": "audience"
+      }
+    },
+    {
+      "id": "key_visual",
+      "layout": "gallery",
+      "min_depth": "short",
+      "requires": [
+        "images:any"
+      ],
+      "params": {
+        "variant": "single_hero",
+        "max_items": 1
+      }
+    },
+    {
+      "id": "details",
+      "layout": "gallery",
+      "min_depth": "standard",
+      "requires": [
+        "images:count>=2"
+      ],
+      "params": {
+        "variant": "pairs",
+        "skip_first": true
+      }
+    },
+    {
+      "id": "typography",
+      "layout": "text",
+      "min_depth": "standard",
+      "requires": [
+        "brief:typography"
+      ],
+      "params": {
+        "field": "typography"
+      }
+    },
+    {
+      "id": "color_palette",
+      "layout": "palette",
+      "min_depth": "short",
+      "requires": [
+        "palette"
+      ]
+    },
+    {
+      "id": "mockups",
+      "layout": "mockups",
+      "min_depth": "standard",
+      "requires": [
+        "mockups"
+      ]
+    },
+    {
+      "id": "detail_pages",
+      "layout": "image_only",
+      "min_depth": "premium",
+      "requires": [
+        "images:any"
+      ]
+    },
+    {
+      "id": "deliverables",
+      "layout": "deliverables",
+      "min_depth": "detailed",
+      "requires": [
+        "images:any"
+      ]
+    },
+    {
+      "id": "recommendations",
+      "layout": "recommendations",
+      "min_depth": "standard",
+      "requires": [
+        "flag:include_recommendations"
+      ]
+    },
+    {
+      "id": "closing",
+      "layout": "closing",
+      "min_depth": "short"
+    }
+  ]
+}

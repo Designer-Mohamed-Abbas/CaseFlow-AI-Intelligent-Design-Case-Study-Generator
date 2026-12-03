@@ -1,0 +1,29 @@
+{
+  "page_width": 1400,
+  "min_page_height": 820,
+  "max_page_height": 3400,
+  "margin": 96,
+  "max_asset_dimension": 4000,
+  "pdf_render_dpi": 144,
+  "pdf_max_pages": 12,
+  "pdf_points_per_px": 0.75,
+  "classification": {
+    "min_confidence": 0.20,
+    "min_margin": 0.04,
+    "note": "Heuristic decision threshold, NOT a calibrated probability."
+  },
+  "quality_presets": {
+    "draft":    {"scale": 1, "jpg_quality": 80},
+    "standard": {"scale": 1, "jpg_quality": 92},
+    "high":     {"scale": 2, "jpg_quality": 95}
+  },
+  "default_quality": "standard",
+  "default_depth": "standard",
+  "depths": ["short", "standard", "detailed", "premium"],
+  "mockups": {
+    "min_longest_side": 1200,
+    "min_match_score": 2.0,
+    "max_per_project": 3
+  },
+  "image_upscale_limit": 1.6
+}

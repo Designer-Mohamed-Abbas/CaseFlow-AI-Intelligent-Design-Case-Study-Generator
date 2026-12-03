@@ -1,0 +1,17 @@
+{
+  "name": "Fitly - Fitness Tracking App",
+  "description": "Concept mobile app that turns daily activity into a simple weekly plan.",
+  "client_type": "concept",
+  "role": "UI/UX designer",
+  "tools": [
+    "Figma"
+  ],
+  "problem": "Casual exercisers abandon trackers because dashboards feel like homework.",
+  "goals": [
+    "Show today's progress at a glance",
+    "Make planning a week take under a minute"
+  ],
+  "audience": "Busy adults who want light-touch fitness structure.",
+  "hint": "mobile app ios screens",
+  "depth": "standard"
+}

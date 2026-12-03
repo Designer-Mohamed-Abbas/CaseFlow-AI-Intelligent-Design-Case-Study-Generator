@@ -1,0 +1,17 @@
+{
+  "name": "Nordkind Studio - Website Redesign",
+  "description": "Concept redesign of a furniture studio's marketing site focused on calm, editorial browsing.",
+  "client_type": "concept",
+  "role": "Web designer",
+  "tools": [
+    "Figma"
+  ],
+  "problem": "The existing site buries the portfolio behind heavy navigation.",
+  "goals": [
+    "Lead with the work",
+    "Make enquiries a two-click action"
+  ],
+  "prototype_url": "https://example.com/prototype",
+  "hint": "website landing homepage",
+  "depth": "standard"
+}

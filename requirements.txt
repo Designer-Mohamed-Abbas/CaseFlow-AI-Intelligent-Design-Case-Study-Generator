@@ -1,0 +1,8 @@
+# Core (all required)
+Pillow>=10.0        # image processing + page rendering; needs libraqm for Arabic/RTL shaping
+numpy>=1.24         # palette/validation maths
+reportlab>=4.0      # PDF assembly
+pypdf>=4.0          # PDF validation + text extraction
+pypdfium2>=4.0      # PDF input rendering + validation rendering (pdf2image/pdftoppm is an optional fallback)
+# Optional
+# pdf2image>=1.16   # fallback PDF rasteriser (needs poppler)

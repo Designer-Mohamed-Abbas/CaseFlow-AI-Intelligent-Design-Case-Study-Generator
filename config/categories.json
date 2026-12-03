@@ -1,0 +1,442 @@
+{
+  "version": 1,
+  "note": "Add a category by appending an entry here and (optionally) a template folder. No Python changes needed for new keyword-based categories.",
+  "categories": [
+    {
+      "id": "branding",
+      "label": "Branding & Visual Identity",
+      "family": "graphic",
+      "template": "branding",
+      "keywords": [
+        "brand",
+        "branding",
+        "identity",
+        "visual identity",
+        "logo",
+        "logotype",
+        "wordmark",
+        "brand guidelines",
+        "brandbook",
+        "stationery",
+        "لوجو",
+        "هوية",
+        "شعار",
+        "براند"
+      ],
+      "subcategories": {
+        "logo": [
+          "logo",
+          "logotype",
+          "wordmark",
+          "monogram",
+          "لوجو",
+          "شعار"
+        ],
+        "visual-identity": [
+          "identity",
+          "guidelines",
+          "brandbook",
+          "هوية"
+        ]
+      },
+      "mockup_tags": [
+        "business-card",
+        "stationery",
+        "packaging",
+        "bag",
+        "product",
+        "signage",
+        "letterhead",
+        "mug",
+        "tote",
+        "card"
+      ],
+      "label_ar": "الهوية البصرية والعلامة التجارية"
+    },
+    {
+      "id": "social-media",
+      "label": "Social Media Design",
+      "family": "graphic",
+      "template": "social-media",
+      "keywords": [
+        "instagram",
+        "social",
+        "social media",
+        "post",
+        "posts",
+        "story",
+        "stories",
+        "carousel",
+        "reel",
+        "tiktok",
+        "facebook",
+        "linkedin",
+        "twitter",
+        "feed",
+        "سوشيال",
+        "بوست",
+        "ستوري"
+      ],
+      "subcategories": {
+        "carousel": [
+          "carousel"
+        ],
+        "stories": [
+          "story",
+          "stories",
+          "ستوري"
+        ]
+      },
+      "mockup_tags": [
+        "phone",
+        "instagram",
+        "feed",
+        "social",
+        "story",
+        "smartphone"
+      ],
+      "label_ar": "تصميم السوشيال ميديا"
+    },
+    {
+      "id": "advertising",
+      "label": "Creative Advertising",
+      "family": "graphic",
+      "template": "advertising",
+      "keywords": [
+        "ad",
+        "ads",
+        "advertising",
+        "advertisement",
+        "billboard",
+        "campaign",
+        "banner",
+        "outdoor",
+        "إعلان",
+        "اعلان",
+        "حملة"
+      ],
+      "subcategories": {
+        "outdoor": [
+          "billboard",
+          "outdoor"
+        ],
+        "digital-ads": [
+          "banner",
+          "ads"
+        ]
+      },
+      "mockup_tags": [
+        "poster",
+        "billboard",
+        "display",
+        "signage",
+        "banner",
+        "street",
+        "bus-stop"
+      ],
+      "label_ar": "الإعلانات الإبداعية"
+    },
+    {
+      "id": "print",
+      "label": "Print Design",
+      "family": "graphic",
+      "template": "print",
+      "keywords": [
+        "poster",
+        "flyer",
+        "brochure",
+        "leaflet",
+        "print",
+        "a4",
+        "a3",
+        "catalog",
+        "catalogue",
+        "menu",
+        "invitation",
+        "بوستر",
+        "فلاير",
+        "بروشور",
+        "منيو"
+      ],
+      "subcategories": {
+        "poster": [
+          "poster",
+          "بوستر"
+        ],
+        "brochure": [
+          "brochure",
+          "leaflet",
+          "بروشور"
+        ],
+        "menu": [
+          "menu",
+          "منيو"
+        ]
+      },
+      "mockup_tags": [
+        "poster",
+        "flyer",
+        "brochure",
+        "paper",
+        "frame",
+        "menu",
+        "leaflet"
+      ],
+      "label_ar": "التصميم المطبوع"
+    },
+    {
+      "id": "packaging",
+      "label": "Packaging Design",
+      "family": "graphic",
+      "template": "packaging",
+      "keywords": [
+        "packaging",
+        "package",
+        "box",
+        "bottle",
+        "label",
+        "can",
+        "pouch",
+        "container",
+        "jar",
+        "تغليف",
+        "عبوة"
+      ],
+      "subcategories": {
+        "bottle": [
+          "bottle"
+        ],
+        "box": [
+          "box"
+        ]
+      },
+      "mockup_tags": [
+        "box",
+        "bottle",
+        "packaging",
+        "pouch",
+        "can",
+        "container",
+        "bag",
+        "jar"
+      ],
+      "label_ar": "تصميم التغليف"
+    },
+    {
+      "id": "editorial",
+      "label": "Editorial Design",
+      "family": "graphic",
+      "template": "print",
+      "keywords": [
+        "editorial",
+        "magazine",
+        "book",
+        "spread",
+        "zine",
+        "annual report",
+        "مجلة",
+        "كتاب"
+      ],
+      "subcategories": {},
+      "mockup_tags": [
+        "magazine",
+        "book",
+        "spread",
+        "paper"
+      ],
+      "label_ar": "التصميم التحريري"
+    },
+    {
+      "id": "presentation",
+      "label": "Presentation Design",
+      "family": "graphic",
+      "template": "general",
+      "keywords": [
+        "presentation",
+        "slides",
+        "deck",
+        "pitch",
+        "بريزنتيشن",
+        "عرض"
+      ],
+      "subcategories": {},
+      "mockup_tags": [
+        "screen",
+        "laptop",
+        "slide"
+      ],
+      "label_ar": "تصميم العروض التقديمية"
+    },
+    {
+      "id": "motion-storyboard",
+      "label": "Motion Graphics Storyboard",
+      "family": "graphic",
+      "template": "general",
+      "keywords": [
+        "storyboard",
+        "motion",
+        "keyframe",
+        "animation frames"
+      ],
+      "subcategories": {},
+      "mockup_tags": [
+        "screen",
+        "tv"
+      ],
+      "label_ar": "ستوري بورد الموشن جرافيك"
+    },
+    {
+      "id": "website",
+      "label": "Web Design",
+      "family": "uiux",
+      "template": "website",
+      "keywords": [
+        "website",
+        "web",
+        "landing",
+        "landing page",
+        "homepage",
+        "web design",
+        "desktop",
+        "موقع",
+        "صفحة هبوط"
+      ],
+      "subcategories": {
+        "landing-page": [
+          "landing",
+          "landing page",
+          "صفحة هبوط"
+        ]
+      },
+      "mockup_tags": [
+        "laptop",
+        "desktop",
+        "browser",
+        "monitor",
+        "imac",
+        "macbook",
+        "screen"
+      ],
+      "label_ar": "تصميم المواقع"
+    },
+    {
+      "id": "ecommerce",
+      "label": "E-commerce UI/UX",
+      "family": "uiux",
+      "template": "website",
+      "keywords": [
+        "ecommerce",
+        "e-commerce",
+        "shop",
+        "store",
+        "checkout",
+        "cart",
+        "product page",
+        "متجر"
+      ],
+      "subcategories": {},
+      "mockup_tags": [
+        "laptop",
+        "desktop",
+        "browser",
+        "phone",
+        "screen"
+      ],
+      "label_ar": "واجهات التجارة الإلكترونية"
+    },
+    {
+      "id": "mobile-app",
+      "label": "Mobile App UI/UX",
+      "family": "uiux",
+      "template": "mobile-app",
+      "keywords": [
+        "app",
+        "mobile",
+        "ios",
+        "android",
+        "iphone",
+        "onboarding",
+        "mobile app",
+        "تطبيق"
+      ],
+      "subcategories": {
+        "onboarding": [
+          "onboarding"
+        ]
+      },
+      "mockup_tags": [
+        "phone",
+        "iphone",
+        "android",
+        "smartphone",
+        "device",
+        "mobile"
+      ],
+      "label_ar": "واجهات وتجربة تطبيقات الموبايل"
+    },
+    {
+      "id": "dashboard",
+      "label": "Dashboard UI/UX",
+      "family": "uiux",
+      "template": "dashboard",
+      "keywords": [
+        "dashboard",
+        "analytics",
+        "admin",
+        "saas",
+        "crm",
+        "panel",
+        "metrics",
+        "لوحة تحكم",
+        "داشبورد"
+      ],
+      "subcategories": {
+        "saas": [
+          "saas"
+        ],
+        "admin": [
+          "admin",
+          "panel"
+        ]
+      },
+      "mockup_tags": [
+        "laptop",
+        "monitor",
+        "browser",
+        "desktop",
+        "screen"
+      ],
+      "label_ar": "واجهات لوحات التحكم"
+    },
+    {
+      "id": "graphic-design",
+      "label": "Graphic Design",
+      "family": "graphic",
+      "template": "general",
+      "keywords": [
+        "graphic",
+        "illustration",
+        "artwork",
+        "typography",
+        "lettering",
+        "art",
+        "تصميم"
+      ],
+      "subcategories": {
+        "typography": [
+          "typography",
+          "lettering"
+        ],
+        "illustration": [
+          "illustration"
+        ]
+      },
+      "mockup_tags": [
+        "poster",
+        "frame",
+        "paper"
+      ],
+      "label_ar": "التصميم الجرافيكي"
+    }
+  ]
+}

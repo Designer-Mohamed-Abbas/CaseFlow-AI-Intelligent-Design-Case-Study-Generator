@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "policy": "Visual research references = inspiration only. Never copy another designer's layout, artwork, text or branding. A source may be reported as 'studied' ONLY if it was really fetched/viewed in the current session and logged via scripts/reference_manager.py record.",
+  "sources": [
+    {"id": "behance", "name": "Behance", "url": "https://www.behance.net/", "type": "case-study", "purpose": ["case study page sequence", "cover composition", "image pacing"]},
+    {"id": "dribbble", "name": "Dribbble", "url": "https://dribbble.com/", "type": "case-study", "purpose": ["shot composition", "UI detail presentation"]},
+    {"id": "pinterest", "name": "Pinterest", "url": "https://www.pinterest.com/", "type": "case-study", "purpose": ["mood and layout inspiration"]},
+    {"id": "mobbin", "name": "Mobbin", "url": "https://mobbin.com/", "type": "ui-ux", "purpose": ["mobile/web flow patterns", "screen grouping"]},
+    {"id": "awwwards", "name": "Awwwards", "url": "https://www.awwwards.com/", "type": "ui-ux", "purpose": ["web presentation patterns", "typography hierarchy"]},
+    {"id": "mockup-world", "name": "Mockup World", "url": "https://mockupworld.co/", "type": "mockup", "purpose": ["mockup types per category"]},
+    {"id": "ls-graphics", "name": "LS Graphics", "url": "https://www.ls.graphics/", "type": "mockup", "purpose": ["mockup types per category"]},
+    {"id": "freepik", "name": "Freepik", "url": "https://www.freepik.com/", "type": "mockup", "purpose": ["mockup types per category"]},
+    {"id": "placeit", "name": "Placeit", "url": "https://placeit.net/", "type": "mockup", "purpose": ["mockup types per category"]},
+    {"id": "dynamic-mockups", "name": "Dynamic Mockups", "url": "https://dynamicmockups.com/", "type": "mockup", "purpose": ["mockup types per category"]}
+  ],
+  "study_checklist": [
+    "page composition", "image placement", "typography hierarchy", "spacing rhythm", "storytelling order", "how many pages / how long"
+  ]
+}

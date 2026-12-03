@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "policy": "Sources are for MANUAL browsing / authorized downloads. No scraping, no CAPTCHA/login/paywall bypass. Licensing must be checked per asset. Entries below carry no verified API or automation permission.",
+  "sources": [
+    {"id": "mockup-world", "name": "Mockup World", "url": "https://mockupworld.co/", "kind": "free-and-premium-library", "api_verified": false, "automation_allowed": false, "license_note": "Per-asset license; check each download page."},
+    {"id": "ls-graphics", "name": "LS Graphics", "url": "https://www.ls.graphics/", "kind": "library", "api_verified": false, "automation_allowed": false, "license_note": "Per-asset license; check each download page."},
+    {"id": "freepik", "name": "Freepik", "url": "https://www.freepik.com/", "kind": "stock-library", "api_verified": false, "automation_allowed": false, "license_note": "Free assets usually require attribution; premium requires a subscription. Verify before use."},
+    {"id": "placeit", "name": "Placeit", "url": "https://placeit.net/", "kind": "online-generator", "api_verified": false, "automation_allowed": false, "license_note": "Subscription terms apply; use their own editor."},
+    {"id": "dynamic-mockups", "name": "Dynamic Mockups", "url": "https://dynamicmockups.com/", "kind": "online-generator", "api_verified": false, "automation_allowed": false, "license_note": "Verify whether an official API/plan is available to you before integrating."}
+  ]
+}

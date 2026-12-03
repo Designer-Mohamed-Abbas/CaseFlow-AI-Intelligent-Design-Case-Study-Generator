@@ -1,0 +1,251 @@
+{
+  "id": "dashboard",
+  "family": "uiux",
+  "page_rhythm": [
+    "dark",
+    "base",
+    "alt",
+    "base",
+    "alt"
+  ],
+  "sections": [
+    {
+      "id": "cover",
+      "layout": "cover",
+      "min_depth": "short"
+    },
+    {
+      "id": "overview",
+      "layout": "text_meta",
+      "min_depth": "short",
+      "requires": [
+        "brief:description"
+      ],
+      "params": {
+        "field": "description"
+      }
+    },
+    {
+      "id": "problem",
+      "layout": "text",
+      "min_depth": "standard",
+      "requires": [
+        "brief:problem"
+      ],
+      "params": {
+        "field": "problem"
+      }
+    },
+    {
+      "id": "goals",
+      "layout": "text",
+      "min_depth": "standard",
+      "requires": [
+        "brief:goals"
+      ],
+      "params": {
+        "field": "goals"
+      }
+    },
+    {
+      "id": "users",
+      "layout": "text",
+      "min_depth": "standard",
+      "requires": [
+        "brief:users"
+      ],
+      "params": {
+        "field": "users"
+      }
+    },
+    {
+      "id": "research",
+      "layout": "text",
+      "min_depth": "standard",
+      "requires": [
+        "brief:research_insights"
+      ],
+      "params": {
+        "field": "research_insights"
+      }
+    },
+    {
+      "id": "personas",
+      "layout": "personas",
+      "min_depth": "standard",
+      "requires": [
+        "brief:personas"
+      ]
+    },
+    {
+      "id": "journey",
+      "layout": "text",
+      "min_depth": "standard",
+      "requires": [
+        "brief:journey"
+      ],
+      "params": {
+        "field": "journey"
+      }
+    },
+    {
+      "id": "architecture",
+      "layout": "text",
+      "min_depth": "standard",
+      "requires": [
+        "brief:architecture"
+      ],
+      "params": {
+        "field": "architecture"
+      }
+    },
+    {
+      "id": "flows",
+      "layout": "flow",
+      "min_depth": "standard",
+      "requires": [
+        "images:role:flow"
+      ],
+      "params": {
+        "roles": [
+          "flow"
+        ]
+      }
+    },
+    {
+      "id": "wireframes",
+      "layout": "flow",
+      "min_depth": "standard",
+      "requires": [
+        "images:role:wireframe"
+      ],
+      "params": {
+        "roles": [
+          "wireframe"
+        ]
+      }
+    },
+    {
+      "id": "ui_design",
+      "layout": "device_showcase",
+      "min_depth": "short",
+      "requires": [
+        "images:any"
+      ],
+      "params": {
+        "frame": "laptop",
+        "wide": true,
+        "roles": [
+          "screen",
+          "hero",
+          "artwork"
+        ]
+      }
+    },
+    {
+      "id": "design_system",
+      "layout": "design_system",
+      "min_depth": "short",
+      "requires": [
+        "palette"
+      ]
+    },
+    {
+      "id": "interaction",
+      "layout": "text",
+      "min_depth": "standard",
+      "requires": [
+        "brief:interaction"
+      ],
+      "params": {
+        "field": "interaction"
+      }
+    },
+    {
+      "id": "prototype",
+      "layout": "prototype",
+      "min_depth": "standard",
+      "requires": [
+        "brief:prototype_url"
+      ]
+    },
+    {
+      "id": "usability",
+      "layout": "text",
+      "min_depth": "standard",
+      "requires": [
+        "brief:usability_testing"
+      ],
+      "params": {
+        "field": "usability_testing"
+      }
+    },
+    {
+      "id": "results",
+      "layout": "text",
+      "min_depth": "standard",
+      "requires": [
+        "brief:results"
+      ],
+      "params": {
+        "field": "results"
+      }
+    },
+    {
+      "id": "final_screens",
+      "layout": "gallery",
+      "min_depth": "detailed",
+      "requires": [
+        "images:count>=3"
+      ],
+      "params": {
+        "variant": "grid",
+        "roles": [
+          "screen",
+          "hero",
+          "artwork"
+        ]
+      }
+    },
+    {
+      "id": "mockups",
+      "layout": "mockups",
+      "min_depth": "standard",
+      "requires": [
+        "mockups"
+      ]
+    },
+    {
+      "id": "detail_pages",
+      "layout": "image_only",
+      "min_depth": "premium",
+      "requires": [
+        "images:any"
+      ]
+    },
+    {
+      "id": "recommendations",
+      "layout": "recommendations",
+      "min_depth": "standard",
+      "requires": [
+        "flag:include_recommendations"
+      ]
+    },
+    {
+      "id": "conclusion",
+      "layout": "text",
+      "min_depth": "standard",
+      "requires": [
+        "brief:conclusion"
+      ],
+      "params": {
+        "field": "conclusion"
+      }
+    },
+    {
+      "id": "closing",
+      "layout": "closing",
+      "min_depth": "short"
+    }
+  ]
+}
